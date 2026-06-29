@@ -8,37 +8,35 @@
 
 - Batool Akhlaq
 
+**GitHub username:**
+
+- [@btlakqq](https://github.com/btlakqq)
+
 ---
 
-## 💡 Your Idea
+## 💡 Our Idea
 
-You're building from **one** of the ten ideas in the
-[Cohort 1 Product Challenge](https://github.com/Comebck-Pakistan/cohort-1-product-challenge). The
-idea is a starting line, not a spec — your job is to **narrow it** to one specific user,
-one painful problem, and one small thing you can ship in 8 weeks.
+This solo builder is pursuing a self-directed idea (not one of the ten ideas in the [Cohort 1 Product Challenge](https://github.com/Comebck-Pakistan/cohort-1-product-challenge)). Below are the ideation-stage validation answers, reproduced exactly as submitted.
 
-**Pick one of the ten ideas, then delete the rest of this list:**
+### One specific user
 
-1. The Small-Business Brain (WhatsApp-first)
-2. The Urdu-First Study Coach
-3. The Shoebox-to-Books Bookkeeper
-4. The Freelancer's Co-Pilot
-5. The Always-On Front Desk (Voice/WhatsApp Agent)
-6. The Farmer's Advisor in Your Pocket
-7. The SME Paperwork Generator
-8. The Social-Commerce Support Agent
-9. The Fair First-Round Recruiter
-10. The Public-Services Navigator
+Someone already trying to "make it" by freelancing, side hustling etc who has the skillset and drive to take over and uproot a business, is actively looking for a way in but has never heard of seller financing or micro-acquisitions. They think the only paths are raising VC or building from scratch.
 
-### 📌 Your pick
+### The painful problem
 
-> _Fill this in._
+Their parents don't understand what they do; they trade time for money, month after month. And when they try to go further, every door requires a key they don't have. Banks won't lend on digital assets; they want property, collateral, a guarantor. Investors want traction, a deck, a warm introduction through someone who already has money. Accelerators want a co-founder or a prototype. They are one piece of information away from a completely different career trajectory.
 
-- **Idea you picked:** _#__ — ____________________________________________
-- **One specific user:** _______________________________________________
-- **The painful problem:** _____________________________________________
-- **Your 8-week wedge (the one small thing you'll ship):** ______________
-- **The one number that proves people want it:** _______________________
+### Our 8-week wedge
+
+A simple marketplace-type platform to be able to view real vetted listings with stated acquisition terms, and submit a buyer application or bid for them.
+
+### The one number that proves people want it
+
+5-10 sellers who listed their business with financing terms and 2-5 qualified buyers who completed a profile and showed interest in the listing
+
+### Why we picked this idea
+
+Two businesses showed me exactly where the gap is... Codie Sanchez has built an audience around the idea of buying boring businesses - but what she sells is inspiration and education, not infrastructure. There is no structured, trustworthy platform that actually walks someone through a seller-financed acquisition end to end. The information exists but it is scattered, informal, and built for an American audience with existing capital and context. Then there is Acquire.com, Flippa, and their equivalents; platforms where businesses are listed but the model is broken in a specific way. Sellers are either exiting because the business is declining or cashing out before it does. Buyers are either naive first-timers or opportunists looking for a quick flip. The business changes hands and slowly dies. So these communities exist on reddit and twitter and finding sellers is not hard. The hard and valuable thing is finding and vetting qualified buyers, but then also protecting them later on. The ideal buyer is someone skilled enough to run the business, committed enough to honor the payment structure, and hungry enough to actually grow it. And the story it enables is the kind of zero to hero narrative that markets itself.
 
 ---
 
